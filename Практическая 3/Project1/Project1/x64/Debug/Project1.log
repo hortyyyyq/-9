@@ -1,0 +1,3 @@
+﻿  FileName1.cpp
+FileName1.obj : error LNK2005: "double __cdecl CalculateTriangleArea(double,double)" (?CalculateTriangleArea@@YANNN@Z) уже определен в FileName.obj
+H:\УП\Практическая 3\Project1\x64\Debug\Project1.exe : fatal error LNK1169: обнаружен многократно определенный символ - один или более
